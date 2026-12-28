@@ -21,7 +21,7 @@
     "main": "index.js",
     "dependencies": {
         "abstract-leveldown": "^7.0.0",
-        "aerospike": "^7.0.0",
+        "aerospike": "^8.0.0",
         "levelup": "^5.0.0"
     },
     "overrides": {
